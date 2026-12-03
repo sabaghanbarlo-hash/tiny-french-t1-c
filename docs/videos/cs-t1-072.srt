@@ -1,0 +1,39 @@
+1
+00:00:21,321 --> 00:00:26,405
+Salut, Marinette ! Tu aimes la mode ?
+Hi, Marinette! Do you like fashion?
+
+2
+00:00:27,405 --> 00:00:31,025
+Oui, j'aime la mode et les vêtements.
+Yes, I like fashion and clothes.
+
+3
+00:00:32,425 --> 00:00:36,501
+Ton chapeau est joli, et tes lunettes aussi.
+Your hat is pretty, and your glasses too.
+
+4
+00:00:38,101 --> 00:00:43,857
+Merci ! Je porte un jean et des baskets aujourd'hui.
+Thanks! I'm wearing jeans and sneakers today.
+
+5
+00:00:55,499 --> 00:00:59,575
+Pour la fête, je mets un costume élégant.
+For the party, I'm putting on an elegant suit.
+
+6
+00:01:00,975 --> 00:01:05,411
+Très bien ! Tu es élégante.
+Very good! You look elegant.
+
+7
+00:01:05,511 --> 00:01:08,867
+Et ton maquillage est très joli.
+And your makeup is very pretty.
+
+8
+00:01:10,467 --> 00:01:15,311
+Merci, Adrien. On y va ?
+Thanks, Adrien. Shall we go?
