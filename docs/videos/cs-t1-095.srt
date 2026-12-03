@@ -1,0 +1,39 @@
+1
+00:00:21,525 --> 00:00:25,097
+On pique-nique au parc après les cours ?
+Shall we have a picnic in the park after class?
+
+2
+00:00:26,097 --> 00:00:31,085
+Bien sûr ! Ça dépend de la météo.
+Of course! It depends on the weather.
+
+3
+00:00:32,485 --> 00:00:35,985
+Il fait beau, alors ça roule ?
+The weather is nice, so does that sound good?
+
+4
+00:00:38,285 --> 00:00:42,937
+Tant mieux ! J'apporte des sandwiches.
+That's good! I'll bring sandwiches.
+
+5
+00:00:55,079 --> 00:01:01,075
+Bien entendu, je prends des boissons. Tu veux dix bouteilles ?
+Of course, I'll bring drinks. Do you want ten bottles?
+
+6
+00:01:04,375 --> 00:01:12,483
+N'importe quoi ! Ça suffit, merci. Par contre, prends de l'eau.
+That's nonsense! That's enough, thanks. However, bring some water.
+
+7
+00:01:13,883 --> 00:01:18,919
+Il va pleuvoir. On annule le pique-nique ?
+It's going to rain. Shall we cancel the picnic?
+
+8
+00:01:19,919 --> 00:01:26,347
+Tant pis pour le parc ! Au contraire, faisons le pique-nique chez moi.
+Too bad about the park! On the contrary, let's have the picnic at my place.

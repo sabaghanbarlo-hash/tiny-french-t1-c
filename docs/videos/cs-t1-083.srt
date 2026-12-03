@@ -1,0 +1,39 @@
+1
+00:00:20,673 --> 00:00:26,285
+Salut, Marinette ! Tu veux déjeuner au parc ?
+Hi, Marinette! Do you want to have lunch in the park?
+
+2
+00:00:27,285 --> 00:00:33,977
+Oui, avec plaisir. J'apporte du poulet et de la salade.
+Yes, gladly. I'm bringing chicken and salad.
+
+3
+00:00:34,977 --> 00:00:39,941
+Super ! J'ai des tomates et des carottes.
+Great! I have tomatoes and carrots.
+
+4
+00:00:41,541 --> 00:00:46,265
+Merci. Tu veux aussi une banane ?
+Thanks. Would you also like a banana?
+
+5
+00:00:57,907 --> 00:01:01,983
+Oui, et un yaourt, s'il te plaît.
+Yes, and a yogurt, please.
+
+6
+00:01:05,083 --> 00:01:08,631
+J'ai aussi du beurre et du chocolat.
+I also have butter and chocolate.
+
+7
+00:01:10,031 --> 00:01:14,155
+Après le déjeuner, on partage un gâteau ?
+After lunch, shall we share a cake?
+
+8
+00:01:15,155 --> 00:01:19,999
+Bonne idée ! Et de la soupe pour ce soir ?
+Good idea! And some soup for tonight?

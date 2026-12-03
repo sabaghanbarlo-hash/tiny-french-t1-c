@@ -1,0 +1,39 @@
+1
+00:00:21,069 --> 00:00:25,169
+J'ai un souci : mon vélo est en panne.
+I have a problem: my bike has broken down.
+
+2
+00:00:26,569 --> 00:00:30,933
+Oh non ! Tu as eu un accident ?
+Oh no! Did you have an accident?
+
+3
+00:00:32,333 --> 00:00:35,689
+Non, mais j'ai cassé la roue.
+No, but I broke the wheel.
+
+4
+00:00:37,089 --> 00:00:40,757
+Je peux t'aider à réparer le vélo.
+I can help you repair the bike.
+
+5
+00:00:52,999 --> 00:00:58,875
+Merci. J'ai fait une erreur, je me suis trompé de rue.
+Thanks. I made a mistake; I went down the wrong street.
+
+6
+00:00:59,875 --> 00:01:04,887
+Ce n'est pas grave. Mais il manque une clé.
+It's not serious. But a wrench is missing.
+
+7
+00:01:05,887 --> 00:01:09,507
+Oui, c'est difficile sans clé.
+Yes, it's difficult without a wrench.
+
+8
+00:01:10,507 --> 00:01:13,959
+J'en ai une chez moi ; viens !
+I have one at my place; come over!

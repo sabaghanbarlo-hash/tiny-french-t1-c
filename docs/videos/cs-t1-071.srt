@@ -1,0 +1,39 @@
+1
+00:00:21,141 --> 00:00:25,049
+À la caisse, le total est correct ?
+At the checkout, is the total correct?
+
+2
+00:00:26,049 --> 00:00:30,341
+Oui, et tu as une réduction de cinq euros.
+Yes, and you have a five-euro discount.
+
+3
+00:00:31,341 --> 00:00:35,945
+Super ! Je paie en espèces.
+Great! I’ll pay in cash.
+
+4
+00:00:36,045 --> 00:00:40,697
+Tu as de la monnaie ? J’ai une pièce.
+Do you have any change? I have a coin.
+
+5
+00:00:52,339 --> 00:00:56,079
+Oui, elle est dans mon portefeuille.
+Yes, it’s in my wallet.
+
+6
+00:00:58,379 --> 00:01:02,695
+N’oublie pas : le sac est gratuit aujourd’hui.
+Don’t forget: the bag is free today.
+
+7
+00:01:02,795 --> 00:01:07,231
+Parfait, je vais moins dépenser pour économiser.
+Perfect, I’m going to spend less to save money.
+
+8
+00:01:08,231 --> 00:01:10,603
+Bonne idée !
+Good idea!
