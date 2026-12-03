@@ -1,0 +1,39 @@
+1
+00:00:21,105 --> 00:00:26,813
+Salut, Marinette ! Tu es libre cet après-midi ?
+Hi, Marinette! Are you free this afternoon?
+
+2
+00:00:27,813 --> 00:00:34,121
+Oui, mais je suis occupée maintenant. Ce projet est important.
+Yes, but I’m busy right now. This project is important.
+
+3
+00:00:35,521 --> 00:00:39,765
+C’est possible de travailler ensemble après le cours ?
+Is it possible to work together after class?
+
+4
+00:00:39,865 --> 00:00:46,917
+Oui. Tu es prêt ? Cette idée est intéressante et utile.
+Yes. Are you ready? This idea is interesting and useful.
+
+5
+00:00:58,559 --> 00:01:03,619
+Oui, je suis prêt. Le plan est sûr ?
+Yes, I’m ready. Is the plan reliable?
+
+6
+00:01:04,619 --> 00:01:10,039
+J’en suis sûre. Le tissu est doux pour le costume.
+I’m sure of it. The fabric is soft for the costume.
+
+7
+00:01:11,439 --> 00:01:16,763
+Très bien. Mais le son est faible dans cette vidéo.
+Very good. But the sound is low in this video.
+
+8
+00:01:16,863 --> 00:01:21,347
+D’accord, on augmente le son et on commence !
+Okay, let’s turn up the sound and get started!

@@ -1,0 +1,39 @@
+1
+00:00:21,513 --> 00:00:27,773
+Bonjour, Marinette. Tu as vu l'information dans le journal ?
+Hi, Marinette. Did you see the information in the newspaper?
+
+2
+00:00:28,773 --> 00:00:34,217
+Oui, un journaliste a écrit un article sur le nouveau parc.
+Yes, a journalist wrote an article about the new park.
+
+3
+00:00:35,617 --> 00:00:38,709
+La presse en parle beaucoup.
+The press is talking about it a lot.
+
+4
+00:00:38,809 --> 00:00:43,341
+J'ai regardé un reportage sur une chaîne locale.
+I watched a news report on a local channel.
+
+5
+00:00:55,383 --> 00:00:59,075
+Le titre était intéressant, non ?
+The title was interesting, wasn't it?
+
+6
+00:01:00,075 --> 00:01:04,847
+Oui, le reportage avait pour but d'informer les habitants.
+Yes, the report aimed to inform the residents.
+
+7
+00:01:05,847 --> 00:01:09,515
+La mairie va annoncer la date demain.
+The town hall is going to announce the date tomorrow.
+
+8
+00:01:11,115 --> 00:01:16,727
+Merci, Adrien. C'est une bonne nouvelle !
+Thanks, Adrien. That's good news!
