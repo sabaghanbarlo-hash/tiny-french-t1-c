@@ -1,0 +1,39 @@
+1
+00:00:20,805 --> 00:00:23,945
+Le miroir est sur le mur.
+The mirror is on the wall.
+
+2
+00:00:24,945 --> 00:00:29,405
+Oui, le plafond est blanc et le sol est propre.
+Yes, the ceiling is white and the floor is clean.
+
+3
+00:00:30,805 --> 00:00:34,449
+Où sont le savon et le dentifrice ?
+Where are the soap and toothpaste?
+
+4
+00:00:35,849 --> 00:00:40,405
+Ils sont dans le tiroir, près de la serviette.
+They are in the drawer, near the towel.
+
+5
+00:00:52,647 --> 00:00:57,323
+Merci ! Je prends aussi mon cadeau.
+Thanks! I’ll take my gift too.
+
+6
+00:00:58,723 --> 00:01:01,911
+Et la page de ton devoir ?
+And your homework page?
+
+7
+00:01:04,211 --> 00:01:06,991
+Elle est dans mon sac.
+It’s in my bag.
+
+8
+00:01:08,391 --> 00:01:12,635
+Parfait ! À tout à l’heure !
+Perfect! See you later!
